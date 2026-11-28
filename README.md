@@ -56,3 +56,7 @@ If the leaderboard data ever becomes corrupted, you can easily trigger a factory
 2. Run `recalculateAllPolls()`. 
 
 The script will locate the oldest known historical snapshot, wipe the board, paste the historical baseline, and flawlessly recalculate every subsequent poll. If the recalculation fails, simply run `restoreState()` to undo the changes and revert to your backup.
+
+## Licence
+
+MIT. See [LICENSE](LICENSE). Contributions are welcome: see [CONTRIBUTING](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md).
