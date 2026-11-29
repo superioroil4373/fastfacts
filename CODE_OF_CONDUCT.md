@@ -29,7 +29,7 @@ This code of conduct applies in all project spaces (issues, pull requests, discu
 
 ## Reporting and enforcement
 
-Report unacceptable behaviour to the maintainer at hello@zerofriction.work. Every report will be reviewed promptly and fairly, and the reporter's privacy will be respected.
+Report unacceptable behaviour to the maintainer at support@zerofriction.work. Every report will be reviewed promptly and fairly, and the reporter's privacy will be respected.
 
 The maintainer may remove, edit or reject comments, commits, code, issues and other contributions that don't follow this code of conduct, and may temporarily or permanently ban anyone whose behaviour is harmful.
 
